@@ -8,7 +8,7 @@ The goal of this lab was to utilize the robot previously built in Lab 2 in conju
 # Materials
 The main material used in this lab was the completely assembled robot, which consisted of the chassis assembly, two line followers, two motors and wheels, two bread boards, and an Arduino Uno board. Additionally, Arduino programing software was used to code the robot 
 # Assembly Procedures
-Coming into the lab, the robot was already assembled according to the instructions from Lab 2. From there, the only "assembly" was typing codes and uploading it to the Arduino on board of the robot. A majority of this code was reused from the previous lab and compiled together to make one continuous loop for it to follow the path.
+Coming into the lab, the robot was already assembled according to the instructions from Lab 2. From there, the only "assembly" was typing codes and uploading it to the Arduino on board of the robot. A majority of this code was reused from the previous lab and was modified and compiled together to make one continuous loop for it to follow the path.
 # Test Procedure
 The first test needed to be completed was ensuring the Line Follower sensor values for the tile and black tape were correct from the previous lab. The next step was testing the robots ability to track the tape by having it follow the black tape on the straight portions as well as the turns by adjusting speed and sensor values. The final step involved testing the robot's ability to complete the 180 degree turn by testing the robot stopping at the top of the U and turning around and sensing the tape again to continue back on the track.
 # Test Results
